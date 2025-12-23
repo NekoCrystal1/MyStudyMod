@@ -3,13 +3,12 @@
 	"id": "mystudymod",
 	"version": "${version}",
 	"name": "MyStudyMod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "个人学习模组",
 	"authors": [
-		"Me!"
+		"xiao_hei_hand"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/NekoCrystal1/MyStudyMod"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/mystudymod/icon.png",
@@ -20,6 +19,9 @@
 		],
 		"fabric-datagen": [
 			"com.xiao_hei_hand.mystudymod.MyStudyModDataGenerator"
+		],
+		"client": [
+			"com.xiao_hei_hand.mystudymod.MyStudyModClient"
 		]
 	},
 	"mixins": [
